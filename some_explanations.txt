@@ -1,0 +1,12 @@
+- This archive contains a first folder which contains the necessary files to test our best model (efficientNet-V2S). The second folder contains the necessary files for testing our VIT Model which is trained using the DB3.
+
+We choose efficientNet-V2S based on several criteria:
+1- the size of the model / number of parameters to train: EfficientNet-V2S is the smallest model we tested. The training was much faster than the other models (due to its small number of parameters (and its size) ).
+
+2- Using Adam, this model converged faster and generalized better on unseen data.
+
+3- This model provided better results with a smaller size. We think that this model can used on an embedded system easily (compared to VIT for example and the other models).
+
+We wanted to try VIT since its new in AI (transformers). We have done a small number of tests since we didn't have enough ressources to do other tests. First we only trained the classifier which wasn't a good idea (we did not touch the embeddings … as we froze the earlier parameters in the model). Then we tried an other approach: training the model on our db3. After few test (testing with dropout, adding data augmentation ..), we got 0.88 as a final score on Kaggle. 
+ 
+ 

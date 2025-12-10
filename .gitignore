@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.DS_Store
+.ipynb_checkpoints/
+*.pdf
+# Keep reports if desired, but ignoring generic slides
+Seminaire IA/
+
