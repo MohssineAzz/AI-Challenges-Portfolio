@@ -28,5 +28,7 @@ Implementation of Reinforcement Learning algorithms to train Pacman agents.
 
 ## Authors
 
-[Your Name]
+- **Mohssine Azzizi**
+
+
 
